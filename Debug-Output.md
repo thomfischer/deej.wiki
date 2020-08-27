@@ -1,4 +1,4 @@
-# Debug-Output
+# Debug Output
 This is a list of the possible problems detected by deej-debug and how to fix them.
 
 * `This serial port doesn't exist, check your configuration and make sure it's set correctly.`  
